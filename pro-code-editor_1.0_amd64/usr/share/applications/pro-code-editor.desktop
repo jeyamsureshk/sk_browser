@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=Pro Code Editor
+Comment=React Native Code Editor
+Exec=/usr/bin/pro-code-editor %F
+Icon=text-editor
+Terminal=false
+Type=Application
+Categories=Development;IDE;
+MimeType=text/css;text/html;text/xml;application/xml;

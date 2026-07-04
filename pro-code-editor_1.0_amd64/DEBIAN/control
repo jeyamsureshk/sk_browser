@@ -1,0 +1,8 @@
+Package: pro-code-editor
+Version: 1.0
+Section: devel
+Priority: optional
+Architecture: amd64
+Depends: libxcb-cursor0
+Maintainer: Your Name <jeyamsuresh1@gmail.com>
+Description: A modern React Native code editor built with Python and Qt.
